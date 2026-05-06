@@ -1,15 +1,16 @@
-      import React from "react";
-import Student from "./components/Student"; // Intha line kandippa venum
+ import React, { useState } from 'react';
 
-function StudentList() {
+function App() {
+  const [count, setCount] = useState(0);
+
   return (
-    <div>
-      <h2>Student List</h2>
-      <Student name="Narmatha" dept="CT" />
-      <Student name="Rahul" dept="IT" />
-      <Student name="Priya" dept="BCA" />
+    <div style={{ textAlign: 'center', marginTop: '50px' }}>
+      <h1>Counter App</h1>
+      <h2>{count}</h2>
+      <button onClick={() => setCount(count + 1)} style={{ marginRight: '10px' }}>Increment</button>
+      <button onClick={() => setCount(count - 1)}>Decrement</button>
     </div>
   );
 }
 
-export default StudentList;
+export default App;
